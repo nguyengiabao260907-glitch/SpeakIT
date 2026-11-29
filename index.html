@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SpeakIT — Luyện nói tiếng Anh IT</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="css.css"/>
+
+</head>
+<body class="bg-slate-100 min-h-screen flex items-center justify-center p-4">
+<div class="bg-white w-full max-w-xl rounded-2xl shadow p-6">
+    <h1 class="text-2xl font-bold text-center">SpeakIT</h1>
+    <p class="text-center text-slate-500 mb-4">Luyện giao tiếp tiếng Anh chuyên ngành IT</p>
+
+    <div class="flex gap-2 justify-center mb-4">
+    <button data-scenario="interview" id="inter" class="px-3 py-2 rounded-lg bg-slate-200 selected">Phỏng vấn xin việc</button>
+    <button data-scenario="project" id ="pro" class="px-3 py-2 rounded-lg bg-slate-200 selected">Giới thiệu dự án</button>
+    <button data-scenario="meeting"id="meet" class="px-3 py-2 rounded-lg bg-slate-200 selected">Họp nhóm</button>
+    </div>
+
+    <div class="text-center mb-4">
+    <button id="micBtn" class="text-4xl bg-red-500 text-white w-16 h-16 rounded-full">🎤</button>
+    <p id="status" class="text-sm text-slate-500 mt-2">Bấm mic rồi nói tiếng Anh nhé</p>
+    </div>
+
+    <h2 class="font-semibold">Bạn vừa nói:</h2>
+    <div id="transcript" class="border rounded-lg p-3 min-h-[60px] mb-4 text-slate-700"></div>
+
+    <h2 class="font-semibold">AI phản hồi:</h2>
+    <div id="feedback" class="border rounded-lg p-3 min-h-[80px] mb-4 text-slate-700"></div>
+    <button id="listenBtn" class="w-full py-2 rounded-lg bg-green-600 text-white">🔊 Nghe lại</button>
+</div>
+<script src="script.js" ></script>
+    
+</body>
+</html>

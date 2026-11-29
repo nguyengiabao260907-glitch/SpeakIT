@@ -1,0 +1,8 @@
+button:hover{
+color: aqua;
+background-color: red;
+}
+button:active{
+    color: #27F5EB;
+}
+button.selected { background-color: #2563eb; color: white; }
